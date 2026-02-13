@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
+ENV/
+hiring_model.pkl
+hiring_data_enriched.csv
+# We keep the raw dataset for reproducibility
+# ai_hiring_audit_dataset.csv
